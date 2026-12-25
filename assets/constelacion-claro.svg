@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" role="img" aria-label="De los datos a las decisiones: integración, automatización y visualización">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#edf3f0"/><stop offset="1" stop-color="#dce9e2"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#a5dfca" stop-opacity=".3"/><stop offset="1" stop-color="#a5dfca" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="245" rx="12" fill="url(#bg)"/>
+<g fill="#547762" opacity=".35">
+<circle cx="27" cy="65" r="1"/><circle cx="86" cy="31" r="1.5"/><circle cx="169" cy="54" r="1"/><circle cx="222" cy="23" r="1"/><circle cx="320" cy="69" r="1.3"/><circle cx="398" cy="28" r="1"/><circle cx="515" cy="45" r="1.4"/><circle cx="600" cy="20" r="1"/><circle cx="704" cy="57" r="1"/><circle cx="804" cy="28" r="1.5"/><circle cx="870" cy="77" r="1"/>
+<circle cx="49" cy="200" r="1"/><circle cx="235" cy="220" r="1"/><circle cx="412" cy="207" r="1.3"/><circle cx="642" cy="220" r="1"/><circle cx="845" cy="192" r="1.2"/>
+</g>
+<g fill="none" stroke="#79aa99" stroke-width="1.4">
+<path d="M150 124 Q255 68 350 104 T550 126 T750 100" opacity=".9"/>
+<path d="M150 124 L350 104 550 126 750 100" stroke-dasharray="4 7" opacity=".45"/>
+</g>
+<g fill="url(#glow)"><circle cx="150" cy="124" r="27"/><circle cx="350" cy="104" r="27"/><circle cx="550" cy="126" r="27"/><circle cx="750" cy="100" r="27"/></g>
+<g fill="#3e735e" stroke="#82b9a4" stroke-width="1"><circle cx="150" cy="124" r="4"/><circle cx="350" cy="104" r="4"/><circle cx="550" cy="126" r="4"/><circle cx="750" cy="100" r="4"/></g>
+<g text-anchor="middle" fill="#203a30" font-family="Georgia,serif" font-size="20">
+<text x="150" y="163">Datos</text><text x="350" y="143">Integración</text><text x="550" y="165">Automatización</text><text x="750" y="139">Decisiones</text>
+</g>
+<text x="450" y="224" text-anchor="middle" fill="#426b57" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">INGENIERÍA DE PROCESOS</text>
+</svg>
